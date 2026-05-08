@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+    @apply bg-gray-50 text-gray-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-secondary-light to-primary text-white font-medium py-2 px-4 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow duration-300;
+  }
+  .input-field {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+}
+
+@theme {
+  --color-primary-light: #9f7aea;
+  --color-primary: #764ba2;
+  --color-primary-dark: #553c9a;
+  --color-secondary-light: #667eea;
+  --color-secondary: #5a67d8;
+  --color-secondary-dark: #4c51bf;
+  --font-poppins: 'Poppins', sans-serif;
+  --background-image-gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
